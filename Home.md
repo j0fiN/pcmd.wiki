@@ -1,2 +1,2 @@
-Docs under building
-Check out the (readme)[https://github.com/j0fiN/pcmd]
+Docs under construction.  
+Check out the [readme](https://github.com/j0fiN/pcmd).
